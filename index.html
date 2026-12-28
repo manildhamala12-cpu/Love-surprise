@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#19000d">
+<title>A little surprise for you ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;overflow:hidden;
+background:radial-gradient(ellipse at center,#4b0928 0%,#19000d 58%,#080006 100%);
+color:#fff;font-family:Georgia,serif;text-align:center}
+.scene{position:relative;width:min(92vw,560px);padding:38px 18px;z-index:1}
+.glow{position:absolute;width:240px;height:240px;left:50%;top:34%;transform:translate(-50%,-50%);
+background:#ff176b;border-radius:50%;filter:blur(100px);opacity:.24;animation:glow 2s ease-in-out infinite}
+.heart{position:relative;font-size:clamp(110px,28vw,180px);line-height:1;
+color:#ff2d75;text-shadow:0 0 12px #ff4b91,0 0 35px #ff176b,0 0 70px #ff176b;
+animation:beat 1.15s ease-in-out infinite;display:inline-block}
+h1{margin:22px 0 8px;font-size:clamp(35px,9vw,58px);font-weight:normal;font-style:italic;
+color:#ffd1e1;text-shadow:0 0 14px #ff2d75;animation:appear 2s both}
+p{font-size:clamp(18px,5vw,24px);color:#ffc0d5;margin:10px 0}
+.spark{position:fixed;bottom:-40px;color:#ff5b9a;opacity:0;animation:rise linear infinite;pointer-events:none}
+.spark:nth-child(1){left:8%;animation-duration:7s;animation-delay:0s}
+.spark:nth-child(2){left:22%;animation-duration:9s;animation-delay:2s}
+.spark:nth-child(3){left:76%;animation-duration:8s;animation-delay:1s}
+.spark:nth-child(4){left:91%;animation-duration:10s;animation-delay:3s}
+.spark:nth-child(5){left:48%;animation-duration:8s;animation-delay:4s}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.13)}30%{transform:scale(1)}45%{transform:scale(1.09)}60%{transform:scale(1)}}
+@keyframes glow{50%{opacity:.45;transform:translate(-50%,-50%) scale(1.25)}}
+@keyframes appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes rise{0%{opacity:0;transform:translateY(0) rotate(0)}15%{opacity:.9}100%{opacity:0;transform:translateY(-110vh) rotate(35deg)}}
+</style>
+</head>
+<body>
+<div class="spark">♥</div><div class="spark">♡</div><div class="spark">♥</div><div class="spark">♡</div><div class="spark">♥</div>
+<main class="scene">
+<div class="glow"></div>
+<div class="heart" aria-label="beating heart">♥</div>
+<h1>I Love You</h1>
+<p>Sweetheart ❤️</p>
+<p>You mean everything to me…</p>
+</main>
+</body>
+</html>
